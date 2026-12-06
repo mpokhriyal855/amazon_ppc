@@ -1,0 +1,604 @@
+/* =========================================================
+   NEW ABOUT US SECTION (REF MATCHED & FLUENT SPACING)
+   File: css/about_section.css
+========================================================= */
+
+.about-ref-section {
+    position: relative;
+    background: #ffffff;
+    padding: 60px 24px;
+    color: #0f172a;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.about-ref-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+/* LEFT IMAGE COLUMN WITH FLOATING EXPERT CARD */
+.about-ref-visual {
+    position: relative;
+}
+
+.about-main-img-wrapper {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.12);
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    background: #ffffff;
+}
+
+.about-main-img-wrapper picture,
+.about-main-img-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.about-main-img-wrapper:hover img {
+    transform: scale(1.02);
+}
+
+/* FLOATING TEAM STATUS BADGE OVERLAY */
+.about-floating-status-card {
+    position: absolute;
+    bottom: -15px;
+    right: -15px;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    border-radius: 18px;
+    padding: 18px 22px 14px;
+    box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
+    min-width: 240px;
+    z-index: 3;
+}
+
+.status-header-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.status-green-dot {
+    width: 8px;
+    height: 8px;
+    background: #10b981;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #10b981;
+}
+
+.status-title {
+    font-size: 19px;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.2;
+}
+
+.status-sub {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+/* ANIMATED GRAPH SPARKLINE SVG */
+.status-graph-svg {
+    width: 100%;
+    height: 26px;
+    stroke: #2563eb;
+    stroke-width: 2.5;
+    fill: none;
+    stroke-dasharray: 200;
+    stroke-dashoffset: 200;
+    animation: drawGraph 3s ease forwards infinite;
+}
+
+@keyframes drawGraph {
+    0% { stroke-dashoffset: 200; }
+    50%, 100% { stroke-dashoffset: 0; }
+}
+
+/* RIGHT CONTENT COLUMN */
+.about-ref-content {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.about-tag-blue {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: #2563eb;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.about-ref-title {
+    font-size: clamp(30px, 3.4vw, 42px);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -1px;
+    color: #0f172a;
+    margin-bottom: 18px;
+}
+
+.about-ref-title .highlight-blue {
+    background: linear-gradient(135deg, #2563eb 0%, #06b6d4 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.about-ref-description {
+    font-size: 15px;
+    line-height: 1.65;
+    color: #475569;
+    margin-bottom: 24px;
+}
+
+.about-ref-description h2 {
+    font-size: clamp(20px, 2.2vw, 24px);
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: -0.5px;
+    margin: 24px 0 12px 0;
+}
+
+.about-ref-description h2:first-child {
+    margin-top: 6px;
+}
+
+.about-ref-description h3 {
+    font-size: clamp(17px, 1.8vw, 19px);
+    font-weight: 800;
+    color: #1e293b;
+    letter-spacing: -0.3px;
+    margin: 24px 0 10px 0;
+}
+
+.about-ref-description p {
+    margin-bottom: 14px;
+    line-height: 1.7;
+}
+
+.about-ref-description strong {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.about-ref-description .bio-highlight-quote {
+    font-size: 15px;
+    line-height: 1.65;
+    color: #1e3a8a;
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+    border-left: 4px solid #2563eb;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-top: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.08);
+}
+
+.about-ref-description .bio-highlight-quote strong {
+    color: #1e3a8a;
+    font-weight: 800;
+}
+
+/* CHECKLIST GRID */
+.about-checklist-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 16px;
+    margin-bottom: 24px;
+}
+
+.checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.check-icon-circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: rgba(16, 185, 129, 0.15);
+    color: #059669;
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+/* 4 STAT CARDS ROW */
+.about-stats-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.about-stat-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 14px 12px;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.02);
+    transition: all 0.3s ease;
+}
+
+.about-stat-card:hover {
+    border-color: rgba(37, 99, 235, 0.4);
+    transform: translateY(-2px);
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.08);
+}
+
+.stat-card-num {
+    font-size: 22px;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1.1;
+    margin-bottom: 2px;
+    letter-spacing: -0.5px;
+}
+
+.stat-card-label {
+    font-size: 11px;
+    color: #64748b;
+    font-weight: 500;
+}
+
+/* START YOUR GROWTH JOURNEY ACTION LINK */
+.start-growth-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15.5px;
+    font-weight: 700;
+    color: #2563eb;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    width: fit-content;
+    padding: 6px 0;
+    cursor: pointer;
+}
+
+.start-growth-link:hover {
+    color: #1d4ed8;
+    transform: translateX(6px);
+}
+
+.start-growth-arrow {
+    font-size: 17px;
+    transition: transform 0.3s ease;
+}
+
+.start-growth-link:hover .start-growth-arrow {
+    transform: translateX(4px);
+}
+
+/* =========================================================
+   NEXT-LEVEL FUTURISTIC ANIMATED AEO CARD
+========================================================= */
+.aeo-hero-card {
+    margin-top: 32px;
+    position: relative;
+    border-radius: 24px;
+    padding: 2px;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.6), rgba(99, 102, 241, 0.4), rgba(52, 211, 153, 0.5));
+    background-size: 200% 200%;
+    animation: gradientBorderRotate 6s ease infinite;
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25), 0 0 35px rgba(56, 189, 248, 0.15);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+    overflow: hidden;
+}
+
+@keyframes gradientBorderRotate {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.aeo-hero-card:hover {
+    transform: translateY(-6px) scale(1.005);
+    box-shadow: 0 30px 65px rgba(15, 23, 42, 0.35), 0 0 50px rgba(56, 189, 248, 0.3);
+}
+
+.aeo-border-glow {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.12), transparent 60%);
+    pointer-events: none;
+}
+
+.aeo-card-content {
+    position: relative;
+    z-index: 2;
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 22px;
+    padding: 32px 36px;
+}
+
+.aeo-card-top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.aeo-sonar-badge {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(34, 197, 94, 0.12);
+    border: 1px solid rgba(34, 197, 94, 0.35);
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: #4ade80;
+    letter-spacing: 0.9px;
+}
+
+.sonar-ring {
+    position: absolute;
+    left: 14px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(34, 197, 94, 0.4);
+    animation: sonarPing 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes sonarPing {
+    75%, 100% {
+        transform: scale(2.2);
+        opacity: 0;
+    }
+}
+
+.sonar-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 10px #22c55e;
+    position: relative;
+    z-index: 2;
+}
+
+.aeo-verified-pill {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: #94a3b8;
+    letter-spacing: 0.6px;
+}
+
+.aeo-header-block {
+    margin-bottom: 24px;
+}
+
+.aeo-question-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+    margin: 0 0 12px;
+}
+
+.aeo-animated-gradient {
+    background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #34d399 100%);
+    background-size: 200% 200%;
+    animation: textGradientShift 5s ease infinite;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@keyframes textGradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.aeo-answer-paragraph {
+    font-size: 15px;
+    line-height: 1.72;
+    color: #cbd5e1;
+    margin: 0;
+}
+
+.aeo-answer-paragraph strong {
+    color: #38bdf8;
+    font-weight: 600;
+}
+
+/* =========================================================
+   COMPACT ANIMATED AEO CARD
+========================================================= */
+.aeo-hero-card.compact {
+    margin-top: 20px;
+    border-radius: 18px;
+    padding: 1.5px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16), 0 0 24px rgba(56, 189, 248, 0.12);
+}
+
+.aeo-hero-card.compact .aeo-card-content {
+    border-radius: 16.5px;
+    padding: 20px 24px;
+}
+
+.aeo-hero-card.compact .aeo-card-top-row {
+    margin-bottom: 10px;
+    gap: 8px;
+}
+
+.aeo-hero-card.compact .aeo-sonar-badge {
+    padding: 3px 12px;
+    font-size: 10px;
+    gap: 8px;
+}
+
+.aeo-hero-card.compact .sonar-ring {
+    left: 10px;
+    width: 8px;
+    height: 8px;
+}
+
+.aeo-hero-card.compact .sonar-dot {
+    width: 6px;
+    height: 6px;
+}
+
+.aeo-hero-card.compact .aeo-verified-pill {
+    font-size: 10px;
+}
+
+.aeo-hero-card.compact .aeo-header-block {
+    margin-bottom: 14px;
+}
+
+.aeo-hero-card.compact .aeo-question-title {
+    font-size: 17px;
+    margin: 0 0 6px;
+    letter-spacing: -0.3px;
+}
+
+.aeo-hero-card.compact .aeo-answer-paragraph {
+    font-size: 13.5px;
+    line-height: 1.58;
+}
+
+/* COMPACT PILL TAG STRIP */
+.aeo-compact-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.aeo-pill-tag {
+    background: rgba(30, 41, 59, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    padding: 4px 12px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #94a3b8;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    cursor: default;
+}
+
+.aeo-pill-tag:hover {
+    background: rgba(56, 189, 248, 0.16);
+    border-color: rgba(56, 189, 248, 0.45);
+    color: #38bdf8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(56, 189, 248, 0.12);
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 1024px) {
+    .about-ref-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+    
+    .about-ref-visual {
+        max-width: 550px;
+        margin: 0 auto;
+    }
+
+    .about-ref-section, .data-section, .about-ref-container {
+        max-width: 100vw !important;
+        overflow-x: hidden !important;
+        box-sizing: border-box !important;
+    }
+    
+    .about-floating-status-card {
+        min-width: 135px;
+        max-width: 165px;
+        padding: 8px 10px 6px;
+        border-radius: 12px;
+        right: 4px;
+        bottom: -6px;
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14);
+    }
+    
+    .about-floating-status-card .status-header-row {
+        font-size: 8px;
+        letter-spacing: 0.8px;
+        gap: 4px;
+        margin-bottom: 2px;
+    }
+    
+    .about-floating-status-card .status-green-dot {
+        width: 5px;
+        height: 5px;
+    }
+    
+    .about-floating-status-card .status-title {
+        font-size: 12px;
+        font-weight: 700;
+    }
+    
+    .about-floating-status-card .status-sub {
+        font-size: 9px;
+        margin-bottom: 4px;
+    }
+    
+    .about-floating-status-card .status-graph-svg {
+        height: 14px;
+    }
+}
+
+@media (max-width: 640px) {
+    .about-ref-section {
+        padding: 45px 16px;
+    }
+    
+    .about-checklist-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .about-stats-row {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+    
+    .about-main-img-wrapper img {
+        height: auto;
+    }
+}

@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="symGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="21" fill="url(#bgGrad)" />
+  <g transform="translate(32, 32) rotate(45) translate(-12.5, -12.5)">
+    <rect width="25" height="25" rx="5" fill="url(#symGrad)" />
+    <rect x="5.5" y="5.5" width="14" height="14" rx="2" fill="#0f172a" />
+  </g>
+</svg>
